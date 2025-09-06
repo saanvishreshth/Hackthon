@@ -1,0 +1,11 @@
+openai
+chromadb
+streamlit
+pdfplumber
+python-dotenv
+flask
+numpy
+faiss-cpu
+markdown
+beautifulsoup4
+requests
